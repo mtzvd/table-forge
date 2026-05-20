@@ -1,0 +1,9 @@
+# Add this block to /etc/caddy/Caddyfile.
+# Caddy will issue an SSL certificate over ACME (Let's Encrypt) for the
+# domain. WebSocket support works through `reverse_proxy` out of the box.
+#
+# Replace `relay.example.com` with your own subdomain.
+
+relay.example.com {
+    reverse_proxy localhost:8084
+}

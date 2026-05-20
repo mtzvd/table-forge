@@ -1,0 +1,27 @@
+node_modules
+.svelte-kit
+build
+.DS_Store
+*.log
+
+# Local secrets and env overrides
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+
+# AI assistant working files — keep locally, do not publish
+CLAUDE.md
+.claude/
+
+# Sibling project, lives outside this repo
+sector forge/

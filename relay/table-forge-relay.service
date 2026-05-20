@@ -1,0 +1,23 @@
+[Unit]
+Description=Table Forge WebSocket relay
+After=network.target
+
+[Service]
+Type=simple
+# Replace <user> with the username running the relay.
+User=<user>
+WorkingDirectory=/opt/table-forge-relay
+# Adjust the bun path if it's not installed in the default location.
+ExecStart=/home/<user>/.bun/bin/bun run /opt/table-forge-relay/server.ts
+Restart=always
+RestartSec=2
+Environment=PORT=8084
+Environment=HOST=127.0.0.1
+# Light sandboxing — the relay is stateless and doesn't need filesystem access.
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/table-forge-relay
+ProtectHome=read-only
+
+[Install]
+WantedBy=multi-user.target

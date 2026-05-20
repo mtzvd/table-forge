@@ -1,0 +1,29 @@
+{
+  "name": "table-forge",
+  "version": "0.1.0",
+  "description": "Minimalist virtual tabletop for tabletop RPGs. Map, grid, tokens, drawing tools, dice — all in one screen, no backend required.",
+  "author": "Georgiy Agafonov",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "keywords": ["vtt", "tabletop", "rpg", "ttrpg", "svelte", "sveltekit", "narrative"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mtzvd/table-forge.git"
+  },
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-static": "^3.0.8",
+    "@sveltejs/kit": "^2.15.0",
+    "@sveltejs/vite-plugin-svelte": "^5.0.3",
+    "svelte": "^5.17.0",
+    "svelte-check": "^4.1.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

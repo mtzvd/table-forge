@@ -1,0 +1,13 @@
+{
+	"name": "table-forge-relay",
+	"version": "0.0.1",
+	"description": "Thin stateless WebSocket relay for Table Forge live sharing.",
+	"author": "Georgiy Agafonov",
+	"license": "MIT",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "bun run server.ts",
+		"start": "bun run server.ts"
+	}
+}
